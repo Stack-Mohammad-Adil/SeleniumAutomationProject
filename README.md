@@ -1,7 +1,7 @@
 Selenium Automation Project
 Overview
 
-This project contains automated test scripts for web applications using Selenium WebDriver with Java. It demonstrates functional, regression, and API testing (if applicable) in a structured and maintainable framework.
+This project contains automated test scripts for web applications using Selenium WebDriver with Java. It demonstrates a structured and maintainable framework.
 
 Project Structure
 SeleniumAutomationProject/
