@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [BankingApp Suite]" guice-stage="DEVELOPMENT" verbose="2">
+  <parameter name="browser" value="chrome"/>
+  <listeners>
+    <listener class-name="com.inetBankingUtilities.Reporting"/>
+  </listeners>
+  <test thread-count="5" name="Login Tests(failed)" verbose="2">
+    <classes>
+      <class name="com.inetBankingTestCases.TC_Login_Test_001">
+        <methods>
+          <include name="loginTest"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.inetBankingTestCases.TC_Login_Test_001 -->
+    </classes>
+  </test> <!-- Login Tests(failed) -->
+  <test thread-count="5" name="Login Data Driven Test(failed)" verbose="2">
+    <classes>
+      <class name="com.inetBankingTestCases.TC_LoginDDT_002">
+        <methods>
+          <include name="loginDDT" invocation-numbers="1 3"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.inetBankingTestCases.TC_LoginDDT_002 -->
+    </classes>
+  </test> <!-- Login Data Driven Test(failed) -->
+  <test thread-count="5" name="Adding new customer(failed)" verbose="2">
+    <classes>
+      <class name="com.inetBankingTestCases.TC_AddNewCustomer_003">
+        <methods>
+          <include name="addNewCustomer"/>
+          <include name="tearDown"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- com.inetBankingTestCases.TC_AddNewCustomer_003 -->
+    </classes>
+  </test> <!-- Adding new customer(failed) -->
+</suite> <!-- Failed suite [BankingApp Suite] -->

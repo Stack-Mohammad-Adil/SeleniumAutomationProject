@@ -1,0 +1,9 @@
+/bin/
+/target/
+/logs/
+/*.class
+/.settings/
+/*.iml
+/.metadata/
+/*.log
+/.idea/

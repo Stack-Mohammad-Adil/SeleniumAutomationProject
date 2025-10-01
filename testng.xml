@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BankingApp Suite" verbose="2" parallel="false">
+
+	<parameter name="browser" value="chrome" />
+	<listeners>
+		<listener class-name="com.inetBankingUtilities.Reporting"></listener>
+	</listeners>
+	<test name="Login Tests">
+		<classes>
+			<class name="com.inetBankingTestCases.TC_Login_Test_001" />
+		</classes>
+	</test>
+	<test name="Login Data Driven Test">
+		<classes>
+			<class name="com.inetBankingTestCases.TC_LoginDDT_002" />
+		</classes> 
+	</test>
+	<test name="Adding new customer">
+		<classes>
+			<class name="com.inetBankingTestCases.TC_AddNewCustomer_003" />
+		</classes>
+	</test>
+</suite>
